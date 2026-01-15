@@ -1,0 +1,5 @@
+{
+  "name": "Gestión de Partes Diarios - Recolección Municipal",
+  "description": "Sistema administrativo profesional para la gestión de partes diarios de recolección de residuos, reemplazando sistemas Excel con una arquitectura escalable y auditable.",
+  "requestFramePermissions": []
+}
